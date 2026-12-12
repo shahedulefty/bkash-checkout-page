@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PHP >= 8.1](https://img.shields.io/badge/PHP-%3E%3D8.1-777BB4.svg)](https://www.php.net/)
-[![PHP Lint](https://github.com/your-username/bkash-payment-link/actions/workflows/lint.yml/badge.svg)](https://github.com/your-username/bkash-payment-link/actions/workflows/lint.yml)
+[![PHP Lint](https://github.com/shahedulefty/bkash-checkout-page/actions/workflows/lint.yml/badge.svg)](https://github.com/shahedulefty/bkash-checkout-page/actions/workflows/lint.yml)
 
 **কোনো ফ্রেমওয়ার্ক বা Composer ডিপেনডেন্সি ছাড়াই Plain PHP 8.1+ দিয়ে তৈরি হালকা bKash Tokenized Checkout (`v1.2.0-beta`) পেমেন্ট-লিংক পেজ — সাথে SQLite রসিদ এবং বিল্ট-ইন সিকিউরিটি।**
 
@@ -56,11 +56,11 @@
 ১. কোড নামান (পাবলিক ফোল্ডারের বাইরে রাখুন—শুধু `public/` ওয়েব-অ্যাক্সেসযোগ্য থাকবে):
    - **বিকল্প ১ — Git clone:**
      ```bash
-     git clone https://github.com/your-username/bkash-payment-link.git
+     git clone https://github.com/shahedulefty/bkash-checkout-page.git
      cd bkash-payment-link
      ```
    - **বিকল্প ২ — Releases থেকে ZIP ডাউনলোড:**
-     [GitHub Releases](https://github.com/your-username/bkash-payment-link/releases) থেকে সর্বশেষ ZIP ফাইল ডাউনলোড করে সার্ভারে আনজিপ করুন।
+     [GitHub Releases](https://github.com/shahedulefty/bkash-checkout-page/releases) থেকে সর্বশেষ ZIP ফাইল ডাউনলোড করে সার্ভারে আনজিপ করুন।
 ২. `.env.example` থেকে `.env` তৈরি করে বিকাশ ক্রেডেনশিয়াল, `APP_URL`, ও `STORE_NAME` বসান:
    ```bash
    cp .env.example .env

@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PHP >= 8.1](https://img.shields.io/badge/PHP-%3E%3D8.1-777BB4.svg)](https://www.php.net/)
-[![PHP Lint](https://github.com/your-username/bkash-payment-link/actions/workflows/lint.yml/badge.svg)](https://github.com/your-username/bkash-payment-link/actions/workflows/lint.yml)
+[![PHP Lint](https://github.com/shahedulefty/bkash-checkout-page/actions/workflows/lint.yml/badge.svg)](https://github.com/shahedulefty/bkash-checkout-page/actions/workflows/lint.yml)
 
 **A lightweight, zero-dependency PHP 8.1+ payment-link page for bKash Tokenized Checkout (`v1.2.0-beta`) with SQLite receipts and built-in security.**
 
@@ -56,11 +56,11 @@ Share a single URL (`https://pay.example.com/`) or prefilled link (`?amount=500&
 1. **Get the code** (place it outside your public folder—only `public/` is web-accessible):
    - **Option A — Git clone:**
      ```bash
-     git clone https://github.com/your-username/bkash-payment-link.git
+     git clone https://github.com/shahedulefty/bkash-checkout-page.git
      cd bkash-payment-link
      ```
    - **Option B — Download ZIP from Releases:**
-     Download the latest release archive from [GitHub Releases](https://github.com/your-username/bkash-payment-link/releases), extract it to your server directory, and `cd` into it.
+     Download the latest release archive from [GitHub Releases](https://github.com/shahedulefty/bkash-checkout-page/releases), extract it to your server directory, and `cd` into it.
 2. **Create `.env`** from `.env.example`:
    ```bash
    cp .env.example .env
