@@ -1,0 +1,7 @@
+.env
+storage/*.sqlite*
+storage/token.json
+storage/logs/*
+storage/backups/*
+!storage/.gitkeep
+.DS_Store

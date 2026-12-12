@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a reproducible bug in the bKash payment-link app
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Never paste `.env` credentials, `BKASH_APP_KEY`, `BKASH_APP_SECRET`, `BKASH_PASSWORD`, or `SIGN_SECRET`."
+  - type: input
+    id: php_version
+    attributes:
+      label: PHP Version
+      placeholder: "e.g. 8.2.15"
+    validations:
+      required: true
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Hosting Type
+      options:
+        - Shared Hosting / cPanel
+        - VPS (Nginx + PHP-FPM)
+        - VPS (Apache)
+        - Local / Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant `storage/logs/app.log` lines (secrets removed)
+      render: text

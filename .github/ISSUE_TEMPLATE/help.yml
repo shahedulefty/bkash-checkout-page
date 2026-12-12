@@ -1,0 +1,37 @@
+name: Setup / Usage Help
+description: Ask a question about installation, configuration, or troubleshooting
+title: "[Help]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Check `docs/troubleshooting.md` and `docs/faq.md` first. Never share API keys or passwords."
+  - type: input
+    id: php_version
+    attributes:
+      label: PHP Version
+      placeholder: "e.g. 8.2.15"
+    validations:
+      required: true
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Hosting Type
+      options:
+        - Shared Hosting / cPanel
+        - VPS (Nginx + PHP-FPM)
+        - VPS (Apache)
+        - Local / Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant `storage/logs/app.log` lines (secrets removed)
+      render: text
